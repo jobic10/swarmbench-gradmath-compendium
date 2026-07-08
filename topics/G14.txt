@@ -1,0 +1,2186 @@
+In linear algebra and functional analysis, a spectral theorem is a result about when a linear operator or matrix can be diagonalized (that is, represented as a diagonal matrix in some basis). This is extremely useful because computations involving a diagonalizable matrix can often be reduced to much simpler computations involving the corresponding diagonal matrix of eigenvalues. The concept of diagonalization is relatively straightforward for operators on finite-dimensional vector spaces but requires some modification for operators on infinite-dimensional spaces. In general, the spectral theorem identifies a class of linear operators that can be modeled by multiplication operators, which are as simple as one can hope to find. In more abstract language, the spectral theorem is a statement about commutative C*-algebras. See also spectral theory for a historical perspective.
+Examples of operators to which the spectral theorem applies are self-adjoint operators or more generally normal operators on Hilbert spaces.
+The spectral theorem also provides a canonical decomposition, called the spectral decomposition, of the underlying vector space on which the operator acts.
+Augustin-Louis Cauchy proved the spectral theorem for symmetric matrices, i.e., that every real, symmetric matrix is diagonalizable. In addition, Cauchy was the first to be systematic about determinants. The spectral theorem as generalized by John von Neumann is today perhaps the most important result of operator theory.
+This article mainly focuses on the simplest kind of spectral theorem, that for a self-adjoint operator on a Hilbert space. However, as noted above, the spectral theorem also holds for normal operators on a Hilbert space.
+
+
+== Finite-dimensional case ==
+
+
+=== Hermitian maps and Hermitian matrices ===
+We begin by considering a Hermitian matrix on 
+  
+    
+      
+        
+          
+            C
+          
+          
+            n
+          
+        
+      
+    
+    {\displaystyle \mathbb {C} ^{n}}
+  
+ (but the following discussion will be adaptable to the more restrictive case of symmetric matrices on 
+  
+    
+      
+        
+          
+            R
+          
+          
+            n
+          
+        
+      
+    
+    {\displaystyle \mathbb {R} ^{n}}
+  
+). We consider a Hermitian map A on a finite-dimensional complex inner product space V endowed with a positive definite sesquilinear inner product 
+  
+    
+      
+        ⟨
+        ⋅
+        ,
+        ⋅
+        ⟩
+      
+    
+    {\displaystyle \langle \cdot ,\cdot \rangle }
+  
+. The Hermitian condition on 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ means that for all x, y ∈ V,
+
+  
+    
+      
+        ⟨
+        A
+        x
+        ,
+        y
+        ⟩
+        =
+        ⟨
+        x
+        ,
+        A
+        y
+        ⟩
+        .
+      
+    
+    {\displaystyle \langle Ax,y\rangle =\langle x,Ay\rangle .}
+  
+
+An equivalent condition is that A* = A, where A* is the Hermitian conjugate of A. In the case that A is identified with a Hermitian matrix, the matrix of A* is equal to its conjugate transpose. (If A is a real matrix, then this is equivalent to AT = A, that is, A is a symmetric matrix.)
+This condition implies that all eigenvalues of a Hermitian map are real: To see this, it is enough to apply it to the case when x = y is an eigenvector. (Recall that an eigenvector of a linear map A is a non-zero vector v such that Av = λv for some scalar λ. The value λ is the corresponding eigenvalue. Moreover, the eigenvalues are roots of the characteristic polynomial.)
+
+We provide a sketch of a proof for the case where the underlying field of scalars is the complex numbers.
+By the fundamental theorem of algebra, applied to the characteristic polynomial of A, there is at least one complex eigenvalue λ1 and corresponding eigenvector v1, which must by definition be non-zero. Then since 
+
+  
+    
+      
+        
+          λ
+          
+            1
+          
+        
+        ⟨
+        
+          v
+          
+            1
+          
+        
+        ,
+        
+          v
+          
+            1
+          
+        
+        ⟩
+        =
+        ⟨
+        A
+        (
+        
+          v
+          
+            1
+          
+        
+        )
+        ,
+        
+          v
+          
+            1
+          
+        
+        ⟩
+        =
+        ⟨
+        
+          v
+          
+            1
+          
+        
+        ,
+        A
+        (
+        
+          v
+          
+            1
+          
+        
+        )
+        ⟩
+        =
+        
+          
+            
+              
+                λ
+                ¯
+              
+            
+          
+          
+            1
+          
+        
+        ⟨
+        
+          v
+          
+            1
+          
+        
+        ,
+        
+          v
+          
+            1
+          
+        
+        ⟩
+        ,
+      
+    
+    {\displaystyle \lambda _{1}\langle v_{1},v_{1}\rangle =\langle A(v_{1}),v_{1}\rangle =\langle v_{1},A(v_{1})\rangle ={\bar {\lambda }}_{1}\langle v_{1},v_{1}\rangle ,}
+  
+ 
+we find that λ1 is real. Now consider the space 
+  
+    
+      
+        
+          
+            
+              K
+            
+          
+          
+            n
+            −
+            1
+          
+        
+        =
+        
+          span
+        
+        (
+        
+          v
+          
+            1
+          
+        
+        
+          )
+          
+            ⊥
+          
+        
+      
+    
+    {\displaystyle {\mathcal {K}}^{n-1}={\text{span}}(v_{1})^{\perp }}
+  
+, the orthogonal complement of v1. By Hermiticity, 
+  
+    
+      
+        
+          
+            
+              K
+            
+          
+          
+            n
+            −
+            1
+          
+        
+      
+    
+    {\displaystyle {\mathcal {K}}^{n-1}}
+  
+ is an invariant subspace of A. To see that, consider any 
+  
+    
+      
+        k
+        ∈
+        
+          
+            
+              K
+            
+          
+          
+            n
+            −
+            1
+          
+        
+      
+    
+    {\displaystyle k\in {\mathcal {K}}^{n-1}}
+  
+ so that 
+  
+    
+      
+        ⟨
+        k
+        ,
+        
+          v
+          
+            1
+          
+        
+        ⟩
+        =
+        0
+      
+    
+    {\displaystyle \langle k,v_{1}\rangle =0}
+  
+ by definition of 
+  
+    
+      
+        
+          
+            
+              K
+            
+          
+          
+            n
+            −
+            1
+          
+        
+      
+    
+    {\displaystyle {\mathcal {K}}^{n-1}}
+  
+.  To satisfy invariance, we need to check if 
+  
+    
+      
+        A
+        (
+        k
+        )
+        ∈
+        
+          
+            
+              K
+            
+          
+          
+            n
+            −
+            1
+          
+        
+      
+    
+    {\displaystyle A(k)\in {\mathcal {K}}^{n-1}}
+  
+. This is true because, 
+  
+    
+      
+        ⟨
+        A
+        (
+        k
+        )
+        ,
+        
+          v
+          
+            1
+          
+        
+        ⟩
+        =
+        ⟨
+        k
+        ,
+        A
+        (
+        
+          v
+          
+            1
+          
+        
+        )
+        ⟩
+        =
+        ⟨
+        k
+        ,
+        
+          λ
+          
+            1
+          
+        
+        
+          v
+          
+            1
+          
+        
+        ⟩
+        =
+        0
+      
+    
+    {\displaystyle \langle A(k),v_{1}\rangle =\langle k,A(v_{1})\rangle =\langle k,\lambda _{1}v_{1}\rangle =0}
+  
+. Applying the same argument to 
+  
+    
+      
+        
+          
+            
+              K
+            
+          
+          
+            n
+            −
+            1
+          
+        
+      
+    
+    {\displaystyle {\mathcal {K}}^{n-1}}
+  
+ shows that A has at least one real eigenvalue 
+  
+    
+      
+        
+          λ
+          
+            2
+          
+        
+      
+    
+    {\displaystyle \lambda _{2}}
+  
+ and corresponding eigenvector 
+  
+    
+      
+        
+          v
+          
+            2
+          
+        
+        ∈
+        
+          
+            
+              K
+            
+          
+          
+            n
+            −
+            1
+          
+        
+        ⊥
+        
+          v
+          
+            1
+          
+        
+      
+    
+    {\displaystyle v_{2}\in {\mathcal {K}}^{n-1}\perp v_{1}}
+  
+. This can be used to build another invariant subspace 
+  
+    
+      
+        
+          
+            
+              K
+            
+          
+          
+            n
+            −
+            2
+          
+        
+        =
+        
+          span
+        
+        (
+        {
+        
+          v
+          
+            1
+          
+        
+        ,
+        
+          v
+          
+            2
+          
+        
+        }
+        
+          )
+          
+            ⊥
+          
+        
+      
+    
+    {\displaystyle {\mathcal {K}}^{n-2}={\text{span}}(\{v_{1},v_{2}\})^{\perp }}
+  
+. Finite induction then finishes the proof.
+The matrix representation of A in a basis of eigenvectors is diagonal, and by the construction the proof gives a basis of mutually orthogonal eigenvectors; by choosing them to be unit vectors one obtains  an orthonormal basis of eigenvectors. A can be written as a linear combination of pairwise orthogonal projections, called its spectral decomposition. Let
+
+  
+    
+      
+        
+          V
+          
+            λ
+          
+        
+        =
+        {
+        v
+        ∈
+        V
+        :
+        A
+        v
+        =
+        λ
+        v
+        }
+      
+    
+    {\displaystyle V_{\lambda }=\{v\in V:Av=\lambda v\}}
+  
+
+be the eigenspace corresponding to an eigenvalue 
+  
+    
+      
+        λ
+      
+    
+    {\displaystyle \lambda }
+  
+. Note that the definition does not depend on any choice of specific eigenvectors. In general, V is the orthogonal direct sum of the spaces 
+  
+    
+      
+        
+          V
+          
+            λ
+          
+        
+      
+    
+    {\displaystyle V_{\lambda }}
+  
+ where the 
+  
+    
+      
+        λ
+      
+    
+    {\displaystyle \lambda }
+  
+ ranges over the spectrum of 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+.
+When the matrix being decomposed is Hermitian, the spectral decomposition is a special case of the Schur decomposition (see the proof in case of normal matrices below).
+
+
+=== Spectral decomposition and the singular value decomposition ===
+The spectral decomposition is a special case of the singular value decomposition, which states that any matrix  
+  
+    
+      
+        A
+        ∈
+        
+          
+            C
+          
+          
+            m
+            ×
+            n
+          
+        
+      
+    
+    {\displaystyle A\in \mathbb {C} ^{m\times n}}
+  
+ can be expressed as 
+
+  
+    
+      
+        A
+        =
+        U
+        Σ
+        
+          V
+          
+            ∗
+          
+        
+      
+    
+    {\displaystyle A=U\Sigma V^{*}}
+  
+, where 
+  
+    
+      
+        U
+        ∈
+        
+          
+            C
+          
+          
+            m
+            ×
+            m
+          
+        
+      
+    
+    {\displaystyle U\in \mathbb {C} ^{m\times m}}
+  
+ and 
+  
+    
+      
+        V
+        ∈
+        
+          
+            C
+          
+          
+            n
+            ×
+            n
+          
+        
+      
+    
+    {\displaystyle V\in \mathbb {C} ^{n\times n}}
+  
+ are unitary matrices and 
+  
+    
+      
+        Σ
+        ∈
+        
+          
+            R
+          
+          
+            m
+            ×
+            n
+          
+        
+      
+    
+    {\displaystyle \Sigma \in \mathbb {R} ^{m\times n}}
+  
+ is a diagonal matrix. The diagonal entries of 
+  
+    
+      
+        Σ
+      
+    
+    {\displaystyle \Sigma }
+  
+ are uniquely determined by 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ and are known as the singular values of 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+. If 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ is Hermitian, then 
+  
+    
+      
+        
+          A
+          
+            ∗
+          
+        
+        =
+        A
+      
+    
+    {\displaystyle A^{*}=A}
+  
+ and 
+  
+    
+      
+        V
+        Σ
+        
+          U
+          
+            ∗
+          
+        
+        =
+        U
+        Σ
+        
+          V
+          
+            ∗
+          
+        
+      
+    
+    {\displaystyle V\Sigma U^{*}=U\Sigma V^{*}}
+  
+ which implies 
+  
+    
+      
+        U
+        =
+        V
+      
+    
+    {\displaystyle U=V}
+  
+.
+
+
+=== Normal matrices ===
+
+The spectral theorem extends to a more general class of matrices. Let A be an operator on a finite-dimensional inner product space. A is said to be normal  if A*A = AA*. 
+One can show that A is normal if and only if it is unitarily diagonalizable using the Schur decomposition. That is, any matrix can be written as A = UTU*, where U is unitary and T is upper triangular.
+If A is normal, then one sees that TT* = T*T. Therefore, T must be diagonal since a normal upper triangular matrix is diagonal (see normal matrix). The converse is obvious.
+In other words, A is normal if and only if there exists a unitary matrix U such that
+
+  
+    
+      
+        A
+        =
+        U
+        D
+        
+          U
+          
+            ∗
+          
+        
+        ,
+      
+    
+    {\displaystyle A=UDU^{*},}
+  
+
+where D is a diagonal matrix. Then, the entries of the diagonal of D are the eigenvalues of A. The column vectors of U are the eigenvectors of A and they are orthonormal. Unlike the Hermitian case, the entries of D need not be real.
+
+
+== Compact self-adjoint operators ==
+
+In the more general setting of Hilbert spaces, which may have an infinite dimension, the statement of the spectral theorem for compact self-adjoint operators is virtually the same as in the finite-dimensional case.
+
+As for Hermitian matrices, the key point is to prove the existence of at least one nonzero eigenvector. One cannot rely on determinants to show existence of eigenvalues, but one can use a maximization argument analogous to the variational characterization of eigenvalues.
+If the compactness assumption is removed, then it is not true that every self-adjoint operator has eigenvectors; see #Possible absence of eigenvectors.
+
+
+== Bounded self-adjoint operators ==
+
+
+=== Possible absence of eigenvectors ===
+The next generalization we consider is that of bounded self-adjoint operators on a Hilbert space. Such operators may have no eigenvectors: for instance let A be the operator of multiplication by t on 
+  
+    
+      
+        
+          L
+          
+            2
+          
+        
+        (
+        [
+        0
+        ,
+        1
+        ]
+        )
+      
+    
+    {\displaystyle L^{2}([0,1])}
+  
+, that is,
+
+  
+    
+      
+        [
+        A
+        f
+        ]
+        (
+        t
+        )
+        =
+        t
+        f
+        (
+        t
+        )
+        .
+      
+    
+    {\displaystyle [Af](t)=tf(t).}
+  
+
+This operator does not have any eigenvectors in 
+  
+    
+      
+        
+          L
+          
+            2
+          
+        
+        (
+        [
+        0
+        ,
+        1
+        ]
+        )
+      
+    
+    {\displaystyle L^{2}([0,1])}
+  
+. However, its spectrum, suitably defined, is still equal to 
+  
+    
+      
+        [
+        0
+        ,
+        1
+        ]
+      
+    
+    {\displaystyle [0,1]}
+  
+, see  spectrum of bounded operator. It does also have eigenvectors in a larger space. Namely the distribution 
+  
+    
+      
+        f
+        (
+        t
+        )
+        =
+        δ
+        (
+        t
+        −
+        
+          t
+          
+            0
+          
+        
+        )
+      
+    
+    {\displaystyle f(t)=\delta (t-t_{0})}
+  
+, where 
+  
+    
+      
+        δ
+      
+    
+    {\displaystyle \delta }
+  
+ is the Dirac delta function, is an eigenvector when construed in an appropriate sense. The Dirac delta function is however not a function in the classical sense and does not lie in the Hilbert space L2[0, 1]. Thus, the delta-functions are "generalized eigenvectors" of 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ but not eigenvectors in the usual sense. 
+
+
+=== Spectral subspaces and projection-valued measures ===
+In the absence of (true) eigenvectors, one can look for a "spectral subspace" consisting of an almost eigenvector, i.e., a closed subspace 
+  
+    
+      
+        
+          V
+          
+            E
+          
+        
+      
+    
+    {\displaystyle V_{E}}
+  
+ of 
+  
+    
+      
+        V
+      
+    
+    {\displaystyle V}
+  
+ associated with a Borel set 
+  
+    
+      
+        E
+        ⊂
+        σ
+        (
+        A
+        )
+      
+    
+    {\displaystyle E\subset \sigma (A)}
+  
+ in the spectrum of 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+. This subspace can be thought of as the closed span of generalized eigenvectors for 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ with eigenvalues in 
+  
+    
+      
+        E
+      
+    
+    {\displaystyle E}
+  
+. In the above example, where 
+  
+    
+      
+        [
+        A
+        f
+        ]
+        (
+        t
+        )
+        =
+        t
+        f
+        (
+        t
+        )
+        ,
+        
+      
+    
+    {\displaystyle [Af](t)=tf(t),\;}
+  
+ we might consider the subspace of functions supported on a small interval 
+  
+    
+      
+        [
+        a
+        ,
+        a
+        +
+        ε
+        ]
+      
+    
+    {\displaystyle [a,a+\varepsilon ]}
+  
+ inside 
+  
+    
+      
+        [
+        0
+        ,
+        1
+        ]
+      
+    
+    {\displaystyle [0,1]}
+  
+. This space is invariant under 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ and for any 
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+ in this subspace, 
+  
+    
+      
+        A
+        f
+      
+    
+    {\displaystyle Af}
+  
+ is very close to 
+  
+    
+      
+        a
+        f
+      
+    
+    {\displaystyle af}
+  
+. Each subspace, in turn, is encoded by the associated projection operator, and the collection of all the subspaces is then represented by a projection-valued measure. 
+One formulation of the spectral theorem expresses the operator A as an integral of the coordinate function over the operator's spectrum 
+  
+    
+      
+        σ
+        (
+        A
+        )
+      
+    
+    {\displaystyle \sigma (A)}
+  
+ with respect to a projection-valued measure.
+
+  
+    
+      
+        A
+        =
+        
+          ∫
+          
+            σ
+            (
+            A
+            )
+          
+        
+        λ
+        
+        d
+        π
+        (
+        λ
+        )
+        .
+      
+    
+    {\displaystyle A=\int _{\sigma (A)}\lambda \,d\pi (\lambda ).}
+  
+When the self-adjoint operator in question is compact, this version of the spectral theorem reduces to something similar to the finite-dimensional spectral theorem above, except that the operator is expressed as a finite or countably infinite linear combination of projections, that is, the measure consists only of atoms.
+
+
+=== Multiplication operator version ===
+An alternative formulation of the spectral theorem says that every bounded self-adjoint operator is unitarily equivalent to a multiplication operator, a relatively simple type of operator.
+Multiplication operators are a direct generalization of diagonal matrices. A finite-dimensional Hermitian vector space 
+  
+    
+      
+        V
+      
+    
+    {\displaystyle V}
+  
+ may be coordinatized as the space of functions 
+  
+    
+      
+        f
+        :
+        B
+        →
+        
+          C
+        
+      
+    
+    {\displaystyle f:B\to \mathbb {C} }
+  
+ from a basis 
+  
+    
+      
+        B
+      
+    
+    {\displaystyle B}
+  
+ to the complex numbers, so that the 
+  
+    
+      
+        B
+      
+    
+    {\displaystyle B}
+  
+-coordinates of a vector are the values of the corresponding function 
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+. The finite-dimensional spectral theorem for a self-adjoint operator 
+  
+    
+      
+        A
+        :
+        V
+        →
+        V
+      
+    
+    {\displaystyle A:V\to V}
+  
+ states that there exists an orthonormal basis of eigenvectors 
+  
+    
+      
+        B
+      
+    
+    {\displaystyle B}
+  
+, so that the inner product becomes the dot product with respect to the 
+  
+    
+      
+        B
+      
+    
+    {\displaystyle B}
+  
+-coordinates: thus 
+  
+    
+      
+        V
+      
+    
+    {\displaystyle V}
+  
+ is isomorphic to 
+  
+    
+      
+        
+          L
+          
+            2
+          
+        
+        (
+        B
+        ,
+        μ
+        )
+      
+    
+    {\displaystyle L^{2}(B,\mu )}
+  
+ for the discrete unit measure 
+  
+    
+      
+        μ
+      
+    
+    {\displaystyle \mu }
+  
+ on 
+  
+    
+      
+        B
+      
+    
+    {\displaystyle B}
+  
+. Also 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ is unitarily equivalent to the multiplication operator 
+  
+    
+      
+        [
+        T
+        f
+        ]
+        (
+        v
+        )
+        =
+        λ
+        (
+        v
+        )
+        f
+        (
+        v
+        )
+      
+    
+    {\displaystyle [Tf](v)=\lambda (v)f(v)}
+  
+, where 
+  
+    
+      
+        λ
+        (
+        v
+        )
+      
+    
+    {\displaystyle \lambda (v)}
+  
+ is the eigenvalue of 
+  
+    
+      
+        v
+        ∈
+        B
+      
+    
+    {\displaystyle v\in B}
+  
+: that is, 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ multiplies each 
+  
+    
+      
+        B
+      
+    
+    {\displaystyle B}
+  
+-coordinate by the corresponding eigenvalue 
+  
+    
+      
+        λ
+        (
+        v
+        )
+      
+    
+    {\displaystyle \lambda (v)}
+  
+, the action of a diagonal matrix. Finally, the operator norm 
+  
+    
+      
+        
+          |
+        
+        A
+        
+          |
+        
+        =
+        
+          |
+        
+        T
+        
+          |
+        
+      
+    
+    {\displaystyle |A|=|T|}
+  
+ is equal to the magnitude of the largest eigenvalue 
+  
+    
+      
+        
+          |
+        
+        λ
+        
+          
+            |
+          
+          
+            ∞
+          
+        
+      
+    
+    {\displaystyle |\lambda |_{\infty }}
+  
+.
+The spectral theorem is the beginning of the vast research area of functional analysis called operator theory; see also spectral measure.
+There is also an analogous spectral theorem for bounded normal operators on Hilbert spaces. The only difference in the conclusion is that now 
+  
+    
+      
+        λ
+      
+    
+    {\displaystyle \lambda }
+  
+ may be complex-valued.
+
+
+=== Direct integrals ===
+There is also a formulation of the spectral theorem in terms of direct integrals. It is similar to the multiplication-operator formulation, but more canonical.
+Let 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ be a bounded self-adjoint operator and let 
+  
+    
+      
+        σ
+        (
+        A
+        )
+      
+    
+    {\displaystyle \sigma (A)}
+  
+ be the spectrum of 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+. The direct-integral formulation of the spectral theorem associates two quantities to 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+. First, a measure 
+  
+    
+      
+        μ
+      
+    
+    {\displaystyle \mu }
+  
+ on 
+  
+    
+      
+        σ
+        (
+        A
+        )
+      
+    
+    {\displaystyle \sigma (A)}
+  
+, and second, a family of Hilbert spaces 
+  
+    
+      
+        {
+        
+          H
+          
+            λ
+          
+        
+        }
+        ,
+        
+        
+        λ
+        ∈
+        σ
+        (
+        A
+        )
+        .
+      
+    
+    {\displaystyle \{H_{\lambda }\},\,\,\lambda \in \sigma (A).}
+  
+ We then form the direct integral Hilbert space
+
+  
+    
+      
+        
+          ∫
+          
+            
+              R
+            
+          
+          
+            ⊕
+          
+        
+        
+          H
+          
+            λ
+          
+        
+        
+        d
+        μ
+        (
+        λ
+        )
+        .
+      
+    
+    {\displaystyle \int _{\mathbf {R} }^{\oplus }H_{\lambda }\,d\mu (\lambda ).}
+  
+
+The elements of this space are functions (or "sections") 
+  
+    
+      
+        s
+        (
+        λ
+        )
+        ,
+        
+        
+        λ
+        ∈
+        σ
+        (
+        A
+        )
+        ,
+      
+    
+    {\displaystyle s(\lambda ),\,\,\lambda \in \sigma (A),}
+  
+ such that 
+  
+    
+      
+        s
+        (
+        λ
+        )
+        ∈
+        
+          H
+          
+            λ
+          
+        
+      
+    
+    {\displaystyle s(\lambda )\in H_{\lambda }}
+  
+ for all 
+  
+    
+      
+        λ
+      
+    
+    {\displaystyle \lambda }
+  
+. 
+The direct-integral version of the spectral theorem may be expressed as follows:
+
+The spaces 
+  
+    
+      
+        
+          H
+          
+            λ
+          
+        
+      
+    
+    {\displaystyle H_{\lambda }}
+  
+ can be thought of as something like "eigenspaces" for 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+. Note, however, that unless the one-element set 
+  
+    
+      
+        λ
+      
+    
+    {\displaystyle \lambda }
+  
+ has positive measure, the space 
+  
+    
+      
+        
+          H
+          
+            λ
+          
+        
+      
+    
+    {\displaystyle H_{\lambda }}
+  
+ is not actually a subspace of the direct integral. Thus, the 
+  
+    
+      
+        
+          H
+          
+            λ
+          
+        
+      
+    
+    {\displaystyle H_{\lambda }}
+  
+'s should be thought of as "generalized eigenspace"—that is, the elements of 
+  
+    
+      
+        
+          H
+          
+            λ
+          
+        
+      
+    
+    {\displaystyle H_{\lambda }}
+  
+ are "eigenvectors" that do not actually belong to the Hilbert space.
+Although both the multiplication-operator and direct integral formulations of the spectral theorem express a self-adjoint operator as unitarily equivalent to a multiplication operator, the direct integral approach is more canonical. First, the set over which the direct integral takes place (the spectrum of the operator) is canonical. Second, the function we are multiplying by is canonical in the direct-integral approach: Simply the function 
+  
+    
+      
+        λ
+        ↦
+        λ
+      
+    
+    {\displaystyle \lambda \mapsto \lambda }
+  
+.
+
+
+=== Cyclic vectors and simple spectrum ===
+A vector 
+  
+    
+      
+        φ
+      
+    
+    {\displaystyle \varphi }
+  
+ is called a cyclic vector for 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ if the vectors 
+  
+    
+      
+        φ
+        ,
+        A
+        φ
+        ,
+        
+          A
+          
+            2
+          
+        
+        φ
+        ,
+        …
+      
+    
+    {\displaystyle \varphi ,A\varphi ,A^{2}\varphi ,\ldots }
+  
+ span a dense subspace of the Hilbert space. Suppose 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ is a bounded self-adjoint operator for which a cyclic vector exists. In that case, there is no distinction between the direct-integral and multiplication-operator formulations of the spectral theorem. Indeed, in that case, there is a measure 
+  
+    
+      
+        μ
+      
+    
+    {\displaystyle \mu }
+  
+ on the spectrum 
+  
+    
+      
+        σ
+        (
+        A
+        )
+      
+    
+    {\displaystyle \sigma (A)}
+  
+ of 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ such that 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ is unitarily equivalent to the "multiplication by 
+  
+    
+      
+        λ
+      
+    
+    {\displaystyle \lambda }
+  
+" operator on 
+  
+    
+      
+        
+          L
+          
+            2
+          
+        
+        (
+        σ
+        (
+        A
+        )
+        ,
+        μ
+        )
+      
+    
+    {\displaystyle L^{2}(\sigma (A),\mu )}
+  
+. This result represents 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ simultaneously as a multiplication operator and as a direct integral, since 
+  
+    
+      
+        
+          L
+          
+            2
+          
+        
+        (
+        σ
+        (
+        A
+        )
+        ,
+        μ
+        )
+      
+    
+    {\displaystyle L^{2}(\sigma (A),\mu )}
+  
+ is just a direct integral in which each Hilbert space 
+  
+    
+      
+        
+          H
+          
+            λ
+          
+        
+      
+    
+    {\displaystyle H_{\lambda }}
+  
+ is just 
+  
+    
+      
+        
+          C
+        
+      
+    
+    {\displaystyle \mathbb {C} }
+  
+.
+Not every bounded self-adjoint operator admits a cyclic vector; indeed, by the uniqueness in the direct integral decomposition, this can occur only when all the 
+  
+    
+      
+        
+          H
+          
+            λ
+          
+        
+      
+    
+    {\displaystyle H_{\lambda }}
+  
+'s have dimension one. When this happens, we say that 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ has "simple spectrum" in the sense of spectral multiplicity theory. That is, a bounded self-adjoint operator that admits a cyclic vector should be thought of as the infinite-dimensional generalization of a self-adjoint matrix with distinct eigenvalues (i.e., each eigenvalue has multiplicity one).
+Although not every 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ admits a cyclic vector, it is easy to see that we can decompose the Hilbert space as a direct sum of invariant subspaces on which 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ has a cyclic vector. This observation is the key to the proofs of the multiplication-operator and direct-integral forms of the spectral theorem.
+
+
+=== Functional calculus ===
+One important application of the spectral theorem (in whatever form) is the idea of defining a functional calculus. That is, given a function 
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+ defined on the spectrum of 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+, we wish to define an operator 
+  
+    
+      
+        f
+        (
+        A
+        )
+      
+    
+    {\displaystyle f(A)}
+  
+. If 
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+ is simply a positive power, 
+  
+    
+      
+        f
+        (
+        x
+        )
+        =
+        
+          x
+          
+            n
+          
+        
+      
+    
+    {\displaystyle f(x)=x^{n}}
+  
+, then 
+  
+    
+      
+        f
+        (
+        A
+        )
+      
+    
+    {\displaystyle f(A)}
+  
+ is just the 
+  
+    
+      
+        n
+      
+    
+    {\displaystyle n}
+  
+-th power of 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+, 
+  
+    
+      
+        
+          A
+          
+            n
+          
+        
+      
+    
+    {\displaystyle A^{n}}
+  
+. The interesting cases are where 
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+ is a nonpolynomial function such as a square root or an exponential. Either of the versions of the spectral theorem provides such a functional calculus. In the direct-integral version, for example, 
+  
+    
+      
+        f
+        (
+        A
+        )
+      
+    
+    {\displaystyle f(A)}
+  
+ acts as the "multiplication by 
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+" operator in the direct integral:
+
+  
+    
+      
+        [
+        f
+        (
+        A
+        )
+        s
+        ]
+        (
+        λ
+        )
+        =
+        f
+        (
+        λ
+        )
+        s
+        (
+        λ
+        )
+        .
+      
+    
+    {\displaystyle [f(A)s](\lambda )=f(\lambda )s(\lambda ).}
+  
+
+That is to say, each space 
+  
+    
+      
+        
+          H
+          
+            λ
+          
+        
+      
+    
+    {\displaystyle H_{\lambda }}
+  
+ in the direct integral is a (generalized) eigenspace for 
+  
+    
+      
+        f
+        (
+        A
+        )
+      
+    
+    {\displaystyle f(A)}
+  
+ with eigenvalue 
+  
+    
+      
+        f
+        (
+        λ
+        )
+      
+    
+    {\displaystyle f(\lambda )}
+  
+.
+
+
+== Unbounded self-adjoint operators ==
+Many important linear operators which occur in analysis, such as differential operators, are unbounded. There is also a spectral theorem for self-adjoint operators that applies in these cases.  To give an example, every constant-coefficient differential operator is unitarily equivalent to a multiplication operator. Indeed, the unitary operator that implements this equivalence is the Fourier transform; the multiplication operator is a type of Fourier multiplier.
+In general, spectral theorem for self-adjoint operators may take several equivalent forms. Notably, all of the formulations given in the previous section for bounded self-adjoint operators—the projection-valued measure version, the multiplication-operator version, and the direct-integral version—continue to hold for unbounded self-adjoint operators, with small technical modifications to deal with domain issues. Specifically, the only reason the multiplication operator 
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+ on 
+  
+    
+      
+        
+          L
+          
+            2
+          
+        
+        (
+        [
+        0
+        ,
+        1
+        ]
+        )
+      
+    
+    {\displaystyle L^{2}([0,1])}
+  
+ is bounded, is due to the choice of domain 
+  
+    
+      
+        [
+        0
+        ,
+        1
+        ]
+      
+    
+    {\displaystyle [0,1]}
+  
+. The same operator on, e.g., 
+  
+    
+      
+        
+          L
+          
+            2
+          
+        
+        (
+        
+          R
+        
+        )
+      
+    
+    {\displaystyle L^{2}(\mathbb {R} )}
+  
+ would be unbounded. 
+The notion of "generalized eigenvectors" naturally extends to unbounded self-adjoint operators, as they are characterized as non-normalizable eigenvectors. Contrary to the case of almost eigenvectors, however, the eigenvalues can be real or complex and, even if they are real, do not necessarily belong to the spectrum. Though, for self-adjoint operators there always exist a real subset of "generalized eigenvalues" such that the corresponding set of eigenvectors is complete.
+
+
+== See also ==
+Hahn-Hellinger theorem – Linear operator equal to its own adjointPages displaying short descriptions of redirect targets
+Spectral theory of compact operators
+Spectral theory of normal C*-algebras
+Borel functional calculus
+Spectral theory
+Matrix decomposition
+Canonical form
+Jordan decomposition, of which the spectral decomposition is a special case.
+Singular value decomposition, a generalisation of spectral theorem to arbitrary matrices.
+Eigendecomposition of a matrix
+Wiener–Khinchin theorem
+
+
+== References ==
+
+Sheldon Axler, Linear Algebra Done Right, Springer Verlag, 1997
+Hall, B.C. (2013), Quantum Theory for Mathematicians, Graduate Texts in Mathematics, vol. 267, Springer, Bibcode:2013qtm..book.....H, ISBN 978-1461471158
+Paul Halmos, "What Does the Spectral Theorem Say?", American Mathematical Monthly, volume 70, number 3 (1963), pages 241–247 Other link
+de la Madrid Modino, R. (2001). Quantum mechanics in rigged Hilbert space language (PhD thesis). Universidad de Valladolid.
+M. Reed and B. Simon, Methods of Mathematical Physics, vols I–IV, Academic Press 1972.
+G. Teschl, Mathematical Methods in Quantum Mechanics with Applications to Schrödinger Operators, https://www.mat.univie.ac.at/~gerald/ftp/book-schroe/, American Mathematical Society, 2009.
+Valter Moretti (2017). Spectral Theory and Quantum Mechanics; Mathematical Foundations of Quantum Theories, Symmetries and Introduction to the Algebraic Formulation 2nd Edition. Springer. ISBN 978-3-319-70705-1.

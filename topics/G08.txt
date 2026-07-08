@@ -1,0 +1,2600 @@
+In mathematics, a holomorphic function is a complex-valued function of one or more complex variables that is complex differentiable in a neighbourhood of each point in a domain in complex coordinate space ⁠
+  
+    
+      
+        
+          
+            C
+          
+          
+            n
+          
+        
+      
+    
+    {\displaystyle \mathbb {C} ^{n}}
+  
+⁠. The existence of a complex derivative in a neighbourhood is a very strong condition: It implies that a holomorphic function is infinitely differentiable and locally equal to its own Taylor series (is analytic). Holomorphic functions are the central objects of study in complex analysis.
+Though the term analytic function is often used interchangeably with "holomorphic function", the word "analytic" is defined in a broader sense to denote any function (real, complex, or of more general type) that can be written as a convergent power series in a neighbourhood of each point in its domain. That all holomorphic functions are complex analytic functions, and vice versa, is a major theorem in complex analysis.
+Holomorphic functions are also sometimes referred to as regular functions. A holomorphic function whose domain is the whole complex plane is called an entire function. The phrase "holomorphic at a point ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠" means not just differentiable at ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠, but differentiable everywhere within some close neighbourhood of ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠ in the complex plane.
+
+
+== Definition ==
+
+Given a complex-valued function ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ of a single complex variable, the derivative of ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ at a point ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠ in its domain is defined as the limit
+
+  
+    
+      
+        
+          f
+          ′
+        
+        (
+        
+          z
+          
+            0
+          
+        
+        )
+        =
+        
+          lim
+          
+            z
+            →
+            
+              z
+              
+                0
+              
+            
+          
+        
+        
+          
+            
+              f
+              (
+              z
+              )
+              −
+              f
+              (
+              
+                z
+                
+                  0
+                
+              
+              )
+            
+            
+              z
+              −
+              
+                z
+                
+                  0
+                
+              
+            
+          
+        
+        .
+      
+    
+    {\displaystyle f'(z_{0})=\lim _{z\to z_{0}}{\frac {f(z)-f(z_{0})}{z-z_{0}}}.}
+  
+
+This is the same definition as for the derivative of a real function, except that all quantities are complex. In particular, the limit is taken as the complex number ⁠
+  
+    
+      
+        z
+      
+    
+    {\displaystyle z}
+  
+⁠ tends to ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠, and this means that the same value is obtained for any sequence of complex values for ⁠
+  
+    
+      
+        z
+      
+    
+    {\displaystyle z}
+  
+⁠ that tends to ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠. If the limit exists, ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is said to be complex differentiable at ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠. This concept of complex differentiability shares several properties with real differentiability: It is linear and obeys the product rule, quotient rule, and chain rule.
+A function is holomorphic on an open set ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠ if it is complex differentiable at every point of ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠. A function ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is holomorphic at a point ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠ if it is holomorphic on some neighbourhood of ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠.
+A function is holomorphic on some non-open set ⁠
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+⁠ if it is holomorphic at every point of ⁠
+  
+    
+      
+        A
+      
+    
+    {\displaystyle A}
+  
+⁠.
+A function may be complex differentiable at a point but not holomorphic at this point. For example, the function ⁠
+  
+    
+      
+        
+          f
+          (
+          z
+          )
+          =
+          |
+          z
+          |
+          
+            
+              
+                
+                  
+                    l
+                  
+                
+              
+            
+            
+              2
+            
+          
+          =
+          z
+          
+            
+              
+                z
+                ¯
+              
+            
+          
+        
+      
+    
+    {\displaystyle \textstyle f(z)=\vert z\vert {\vphantom {l}}^{2}=z{\bar {z}}}
+  
+⁠ is complex differentiable at ⁠
+  
+    
+      
+        0
+      
+    
+    {\displaystyle 0}
+  
+⁠, but is not complex differentiable anywhere else, especially including in no place close to ⁠
+  
+    
+      
+        0
+      
+    
+    {\displaystyle 0}
+  
+⁠ (see the Cauchy–Riemann equations, below). So, it is not holomorphic at ⁠
+  
+    
+      
+        0
+      
+    
+    {\displaystyle 0}
+  
+⁠.
+The relationship between real differentiability and complex differentiability is the following: If a complex function ⁠
+  
+    
+      
+        f
+        (
+        x
+        +
+        i
+        y
+        )
+        =
+        u
+        (
+        x
+        ,
+        y
+        )
+        +
+        i
+        
+        v
+        (
+        x
+        ,
+        y
+        )
+      
+    
+    {\displaystyle f(x+iy)=u(x,y)+i\,v(x,y)}
+  
+⁠ is holomorphic, then ⁠
+  
+    
+      
+        u
+      
+    
+    {\displaystyle u}
+  
+⁠ and ⁠
+  
+    
+      
+        v
+      
+    
+    {\displaystyle v}
+  
+⁠ have first partial derivatives with respect to ⁠
+  
+    
+      
+        x
+      
+    
+    {\displaystyle x}
+  
+⁠ and ⁠
+  
+    
+      
+        y
+      
+    
+    {\displaystyle y}
+  
+⁠, and satisfy the Cauchy–Riemann equations:
+
+  
+    
+      
+        
+          
+            
+              ∂
+              u
+            
+            
+              ∂
+              x
+            
+          
+        
+        =
+        
+          
+            
+              ∂
+              v
+            
+            
+              ∂
+              y
+            
+          
+        
+        
+        
+          
+            and
+          
+        
+        
+        
+          
+            
+              ∂
+              u
+            
+            
+              ∂
+              y
+            
+          
+        
+        =
+        −
+        
+          
+            
+              ∂
+              v
+            
+            
+              ∂
+              x
+            
+          
+        
+        
+      
+    
+    {\displaystyle {\frac {\partial u}{\partial x}}={\frac {\partial v}{\partial y}}\qquad {\mbox{and}}\qquad {\frac {\partial u}{\partial y}}=-{\frac {\partial v}{\partial x}}\,}
+  
+
+or, equivalently, the Wirtinger derivative of ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ with respect to ⁠
+  
+    
+      
+        
+          
+            
+              z
+              ¯
+            
+          
+        
+      
+    
+    {\displaystyle {\bar {z}}}
+  
+⁠, the complex conjugate of ⁠
+  
+    
+      
+        z
+      
+    
+    {\displaystyle z}
+  
+⁠, is zero:
+
+  
+    
+      
+        
+          
+            
+              ∂
+              f
+            
+            
+              ∂
+              
+                
+                  
+                    z
+                    ¯
+                  
+                
+              
+            
+          
+        
+        =
+        0
+        ,
+      
+    
+    {\displaystyle {\frac {\partial f}{\partial {\bar {z}}}}=0,}
+  
+
+which is to say that, roughly, ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is functionally independent from ⁠
+  
+    
+      
+        
+          
+            
+              z
+              ¯
+            
+          
+        
+      
+    
+    {\displaystyle {\bar {z}}}
+  
+⁠, the complex conjugate of ⁠
+  
+    
+      
+        z
+      
+    
+    {\displaystyle z}
+  
+⁠.
+If continuity is not given, the converse is not necessarily true. A simple converse is that if ⁠
+  
+    
+      
+        u
+      
+    
+    {\displaystyle u}
+  
+⁠ and ⁠
+  
+    
+      
+        v
+      
+    
+    {\displaystyle v}
+  
+⁠ have continuous first partial derivatives and satisfy the Cauchy–Riemann equations, then ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is holomorphic. A more satisfying converse, which is much harder to prove, is the Looman–Menchoff theorem: if ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is continuous, ⁠
+  
+    
+      
+        u
+      
+    
+    {\displaystyle u}
+  
+⁠ and ⁠
+  
+    
+      
+        v
+      
+    
+    {\displaystyle v}
+  
+⁠ have first partial derivatives (but not necessarily continuous), and they satisfy the Cauchy–Riemann equations, then ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is holomorphic.
+An immediate useful consequence of the Cauchy–Riemann equations above is that the complex derivative can be defined explicitly in terms of real partial derivatives. If ⁠
+  
+    
+      
+        f
+        (
+        z
+        )
+      
+    
+    {\displaystyle f(z)}
+  
+⁠ is a complex function that is complex differentiable about a point ⁠
+  
+    
+      
+        z
+        =
+        x
+        +
+        i
+        y
+      
+    
+    {\displaystyle z=x+iy}
+  
+⁠ then (as we did earlier in the article) we can write ⁠
+  
+    
+      
+        f
+        (
+        z
+        )
+        =
+        f
+        (
+        x
+        +
+        i
+        y
+        )
+        =
+        u
+        (
+        x
+        ,
+        y
+        )
+        +
+        i
+        v
+        (
+        x
+        ,
+        y
+        )
+      
+    
+    {\displaystyle f(z)=f(x+iy)=u(x,y)+iv(x,y)}
+  
+⁠ and then the complex derivative of the function can be written as ⁠
+  
+    
+      
+        
+          f
+          ′
+        
+        (
+        z
+        )
+        =
+        
+          
+            
+              ∂
+              u
+            
+            
+              ∂
+              x
+            
+          
+        
+        +
+        i
+        
+          
+            
+              ∂
+              v
+            
+            
+              ∂
+              x
+            
+          
+        
+        =
+        
+          
+            
+              ∂
+              v
+            
+            
+              ∂
+              y
+            
+          
+        
+        −
+        i
+        
+          
+            
+              ∂
+              u
+            
+            
+              ∂
+              y
+            
+          
+        
+      
+    
+    {\displaystyle f'(z)={\frac {\partial u}{\partial x}}+i{\frac {\partial v}{\partial x}}={\frac {\partial v}{\partial y}}-i{\frac {\partial u}{\partial y}}}
+  
+⁠.
+
+
+== Terminology ==
+The term holomorphic was introduced in 1875 by Charles Briot and Jean-Claude Bouquet, two of Augustin-Louis Cauchy's students, and derives from the Greek ὅλος (hólos) meaning "whole", and μορφή (morphḗ) meaning "form" or "appearance" or "type", in contrast to the term meromorphic derived from μέρος (méros) meaning "part". A holomorphic function resembles an entire function ("whole") in a domain of the complex plane while a meromorphic function (defined to mean holomorphic except at certain isolated poles), resembles a rational fraction ("part") of entire functions in a domain of the complex plane. Cauchy had instead used the term synectic.
+Today, the term "holomorphic function" is sometimes preferred to "analytic function". An important result in complex analysis is that every holomorphic function is complex analytic, a fact that does not follow obviously from the definitions. The term "analytic" is however also in wide use.
+
+
+== Properties ==
+Because complex differentiation is linear and obeys the product, quotient, and chain rules, the sums, products and compositions of holomorphic functions are holomorphic, and the quotient of two holomorphic functions is holomorphic wherever the denominator is not zero. That is, if functions ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ and ⁠
+  
+    
+      
+        g
+      
+    
+    {\displaystyle g}
+  
+⁠ are holomorphic in a domain ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠, then so are ⁠
+  
+    
+      
+        f
+        +
+        g
+      
+    
+    {\displaystyle f+g}
+  
+⁠, ⁠
+  
+    
+      
+        f
+        −
+        g
+      
+    
+    {\displaystyle f-g}
+  
+⁠, ⁠
+  
+    
+      
+        f
+        g
+      
+    
+    {\displaystyle fg}
+  
+⁠, and ⁠
+  
+    
+      
+        f
+        ∘
+        g
+      
+    
+    {\displaystyle f\circ g}
+  
+⁠. Furthermore, ⁠
+  
+    
+      
+        f
+        
+          /
+        
+        g
+      
+    
+    {\displaystyle f/g}
+  
+⁠ is holomorphic if ⁠
+  
+    
+      
+        g
+      
+    
+    {\displaystyle g}
+  
+⁠ has no zeros in ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠;  otherwise it is meromorphic.
+If one identifies ⁠
+  
+    
+      
+        
+          C
+        
+      
+    
+    {\displaystyle \mathbb {C} }
+  
+⁠ with the real plane ⁠
+  
+    
+      
+        
+          
+            
+              R
+            
+            
+              2
+            
+          
+        
+      
+    
+    {\displaystyle \textstyle \mathbb {R} ^{2}}
+  
+⁠, then the holomorphic functions coincide with those functions of two real variables with continuous first derivatives which solve the Cauchy–Riemann equations, a set of two partial differential equations.
+Every holomorphic function can be separated into its real and imaginary parts ⁠
+  
+    
+      
+        f
+        (
+        x
+        +
+        i
+        y
+        )
+        =
+        u
+        (
+        x
+        ,
+        y
+        )
+        +
+        i
+        
+        v
+        (
+        x
+        ,
+        y
+        )
+      
+    
+    {\displaystyle f(x+iy)=u(x,y)+i\,v(x,y)}
+  
+⁠, and each of these is a harmonic function on ⁠
+  
+    
+      
+        
+          
+            
+              R
+            
+            
+              2
+            
+          
+        
+      
+    
+    {\displaystyle \textstyle \mathbb {R} ^{2}}
+  
+⁠ (each satisfies Laplace's equation ⁠
+  
+    
+      
+        
+          
+            ∇
+            
+              2
+            
+          
+          u
+          =
+          
+            ∇
+            
+              2
+            
+          
+          v
+          =
+          0
+        
+      
+    
+    {\displaystyle \textstyle \nabla ^{2}u=\nabla ^{2}v=0}
+  
+⁠), with ⁠
+  
+    
+      
+        v
+      
+    
+    {\displaystyle v}
+  
+⁠ the harmonic conjugate of ⁠
+  
+    
+      
+        u
+      
+    
+    {\displaystyle u}
+  
+⁠.
+Conversely, every harmonic function ⁠
+  
+    
+      
+        u
+        (
+        x
+        ,
+        y
+        )
+      
+    
+    {\displaystyle u(x,y)}
+  
+⁠ on a simply connected domain ⁠
+  
+    
+      
+        
+          Ω
+          ⊂
+          
+            
+              R
+            
+            
+              2
+            
+          
+        
+      
+    
+    {\displaystyle \textstyle \Omega \subset \mathbb {R} ^{2}}
+  
+⁠ is the real part of a holomorphic function: If ⁠
+  
+    
+      
+        v
+      
+    
+    {\displaystyle v}
+  
+⁠ is the harmonic conjugate of ⁠
+  
+    
+      
+        u
+      
+    
+    {\displaystyle u}
+  
+⁠, unique up to a constant, then ⁠
+  
+    
+      
+        f
+        (
+        x
+        +
+        i
+        y
+        )
+        =
+        u
+        (
+        x
+        ,
+        y
+        )
+        +
+        i
+        
+        v
+        (
+        x
+        ,
+        y
+        )
+      
+    
+    {\displaystyle f(x+iy)=u(x,y)+i\,v(x,y)}
+  
+⁠ is holomorphic.
+Cauchy's integral theorem implies that the contour integral of every holomorphic function along a loop vanishes:
+
+  
+    
+      
+        
+          ∮
+          
+            γ
+          
+        
+        f
+        (
+        z
+        )
+        
+        
+          d
+        
+        z
+        =
+        0.
+      
+    
+    {\displaystyle \oint _{\gamma }f(z)\,\mathrm {d} z=0.}
+  
+
+Here ⁠
+  
+    
+      
+        γ
+      
+    
+    {\displaystyle \gamma }
+  
+⁠ is a rectifiable path in a simply connected complex domain ⁠
+  
+    
+      
+        U
+        ⊂
+        
+          C
+        
+      
+    
+    {\displaystyle U\subset \mathbb {C} }
+  
+⁠ whose start point is equal to its end point, and ⁠
+  
+    
+      
+        f
+        :
+        U
+        →
+        
+          C
+        
+      
+    
+    {\displaystyle f\colon U\to \mathbb {C} }
+  
+⁠ is a holomorphic function.
+Cauchy's integral formula states that every function holomorphic inside a disk is completely determined by its values on the disk's boundary. Furthermore: Suppose ⁠
+  
+    
+      
+        U
+        ⊂
+        
+          C
+        
+      
+    
+    {\displaystyle U\subset \mathbb {C} }
+  
+⁠ is a complex domain, ⁠
+  
+    
+      
+        f
+        :
+        U
+        →
+        
+          C
+        
+      
+    
+    {\displaystyle f\colon U\to \mathbb {C} }
+  
+⁠ is a holomorphic function and the closed disk ⁠
+  
+    
+      
+        D
+        ≡
+        {
+        z
+        :
+        |
+        z
+        −
+        
+          z
+          
+            0
+          
+        
+        |
+        ≤
+        r
+        }
+      
+    
+    {\displaystyle D\equiv \{z:\vert z-z_{0}\vert \leq r\}}
+  
+⁠ is completely contained in ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠. Let ⁠
+  
+    
+      
+        γ
+      
+    
+    {\displaystyle \gamma }
+  
+⁠ be the circle forming the boundary of ⁠
+  
+    
+      
+        D
+      
+    
+    {\displaystyle D}
+  
+⁠. Then for every ⁠
+  
+    
+      
+        a
+      
+    
+    {\displaystyle a}
+  
+⁠ in the interior of ⁠
+  
+    
+      
+        D
+      
+    
+    {\displaystyle D}
+  
+⁠:
+
+  
+    
+      
+        f
+        (
+        a
+        )
+        =
+        
+          
+            1
+            
+              2
+              π
+              i
+            
+          
+        
+        
+          ∮
+          
+            γ
+          
+        
+        
+          
+            
+              f
+              (
+              z
+              )
+            
+            
+              z
+              −
+              a
+            
+          
+        
+        
+        
+          d
+        
+        z
+      
+    
+    {\displaystyle f(a)={\frac {1}{2\pi i}}\oint _{\gamma }{\frac {f(z)}{z-a}}\,\mathrm {d} z}
+  
+
+where the contour integral is taken counter-clockwise.
+The derivative ⁠
+  
+    
+      
+        
+          
+            f
+            ′
+          
+        
+        (
+        a
+        )
+      
+    
+    {\displaystyle {f'}(a)}
+  
+⁠ can be written as a contour integral using Cauchy's differentiation formula:
+
+  
+    
+      
+        
+          f
+          ′
+        
+        
+        (
+        a
+        )
+        =
+        
+          
+            1
+            
+              2
+              π
+              i
+            
+          
+        
+        
+          ∮
+          
+            γ
+          
+        
+        
+          
+            
+              f
+              (
+              z
+              )
+            
+            
+              (
+              z
+              −
+              a
+              
+                )
+                
+                  2
+                
+              
+            
+          
+        
+        
+        
+          d
+        
+        z
+        ,
+      
+    
+    {\displaystyle f'\!(a)={\frac {1}{2\pi i}}\oint _{\gamma }{\frac {f(z)}{(z-a)^{2}}}\,\mathrm {d} z,}
+  
+
+for any simple loop positively winding once around ⁠
+  
+    
+      
+        a
+      
+    
+    {\displaystyle a}
+  
+⁠, and
+
+  
+    
+      
+        
+          f
+          ′
+        
+        
+        (
+        a
+        )
+        =
+        
+          lim
+          
+            γ
+            →
+            a
+          
+        
+        
+          
+            i
+            
+              2
+              
+                
+                  A
+                
+              
+              (
+              γ
+              )
+            
+          
+        
+        
+          ∮
+          
+            γ
+          
+        
+        f
+        (
+        z
+        )
+        
+        
+          d
+        
+        
+          
+            
+              z
+              ¯
+            
+          
+        
+        ,
+      
+    
+    {\displaystyle f'\!(a)=\lim \limits _{\gamma \to a}{\frac {i}{2{\mathcal {A}}(\gamma )}}\oint _{\gamma }f(z)\,\mathrm {d} {\bar {z}},}
+  
+
+for infinitesimal positive loops ⁠
+  
+    
+      
+        γ
+      
+    
+    {\displaystyle \gamma }
+  
+⁠ around ⁠
+  
+    
+      
+        a
+      
+    
+    {\displaystyle a}
+  
+⁠.
+In regions where the first derivative is not zero, holomorphic functions are conformal: they preserve angles and the shape (but not size) of small figures.
+Every holomorphic function is analytic. That is, a holomorphic function ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ has derivatives of every order at each point ⁠
+  
+    
+      
+        a
+      
+    
+    {\displaystyle a}
+  
+⁠ in its domain, and it coincides with its own Taylor series at ⁠
+  
+    
+      
+        a
+      
+    
+    {\displaystyle a}
+  
+⁠ in a neighbourhood of ⁠
+  
+    
+      
+        a
+      
+    
+    {\displaystyle a}
+  
+⁠. In fact, ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ coincides with its Taylor series at ⁠
+  
+    
+      
+        a
+      
+    
+    {\displaystyle a}
+  
+⁠ in any disk centred at that point and lying within the domain of the function.
+From an algebraic point of view, the set of holomorphic functions on an open set is a commutative ring and a complex vector space. Additionally, the set of holomorphic functions in an open set ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠ is an integral domain if and only if the open set ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠ is connected. In fact, it is a locally convex topological vector space, with the seminorms being the suprema on compact subsets.
+From a geometric perspective, a function ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is holomorphic at ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠ if and only if its exterior derivative ⁠
+  
+    
+      
+        
+          d
+        
+        f
+      
+    
+    {\displaystyle \mathrm {d} f}
+  
+⁠ in a neighbourhood ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠ of ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠ is equal to ⁠
+  
+    
+      
+        
+          f
+          ′
+        
+        (
+        z
+        )
+        
+        
+          d
+        
+        z
+      
+    
+    {\displaystyle f'(z)\,\mathrm {d} z}
+  
+⁠ for some continuous function ⁠
+  
+    
+      
+        
+          f
+          ′
+        
+      
+    
+    {\displaystyle f'}
+  
+⁠. It follows from
+
+  
+    
+      
+        0
+        =
+        
+          
+            d
+          
+          
+            2
+          
+        
+        f
+        =
+        
+          d
+        
+        (
+        
+          f
+          ′
+        
+        
+        
+          d
+        
+        z
+        )
+        =
+        
+          d
+        
+        
+          f
+          ′
+        
+        ∧
+        
+          d
+        
+        z
+      
+    
+    {\displaystyle 0=\mathrm {d} ^{2}f=\mathrm {d} (f'\,\mathrm {d} z)=\mathrm {d} f'\wedge \mathrm {d} z}
+  
+
+that ⁠
+  
+    
+      
+        
+          d
+        
+        
+          f
+          ′
+        
+      
+    
+    {\displaystyle \mathrm {d} f'}
+  
+⁠ is also proportional to ⁠
+  
+    
+      
+        
+          d
+        
+        z
+      
+    
+    {\displaystyle \mathrm {d} z}
+  
+⁠, implying that the derivative ⁠
+  
+    
+      
+        
+          d
+        
+        
+          f
+          ′
+        
+      
+    
+    {\displaystyle \mathrm {d} f'}
+  
+⁠ is itself holomorphic and thus that ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is infinitely differentiable. Similarly, ⁠
+  
+    
+      
+        
+          d
+        
+        (
+        f
+        
+        
+          d
+        
+        z
+        )
+        =
+        
+          f
+          ′
+        
+        
+        
+          d
+        
+        z
+        ∧
+        
+          d
+        
+        z
+        =
+        0
+      
+    
+    {\displaystyle \mathrm {d} (f\,\mathrm {d} z)=f'\,\mathrm {d} z\wedge \mathrm {d} z=0}
+  
+⁠ implies that any function ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ that is holomorphic on the simply connected region ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠ is also integrable on ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠.
+For a path ⁠
+  
+    
+      
+        γ
+      
+    
+    {\displaystyle \gamma }
+  
+⁠ from ⁠
+  
+    
+      
+        
+          z
+          
+            0
+          
+        
+      
+    
+    {\displaystyle z_{0}}
+  
+⁠ to ⁠
+  
+    
+      
+        z
+      
+    
+    {\displaystyle z}
+  
+⁠ lying entirely in ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠, define
+
+⁠
+  
+    
+      
+        
+          F
+          
+            γ
+          
+        
+        (
+        z
+        )
+        =
+        F
+        (
+        0
+        )
+        +
+        
+          ∫
+          
+            γ
+          
+        
+        f
+        
+        
+          d
+        
+        z
+        .
+      
+    
+    {\displaystyle F_{\gamma }(z)=F(0)+\int _{\gamma }f\,\mathrm {d} z.}
+  
+⁠
+In light of the Jordan curve theorem and the generalized Stokes' theorem, ⁠
+  
+    
+      
+        
+          F
+          
+            γ
+          
+        
+        (
+        z
+        )
+      
+    
+    {\displaystyle F_{\gamma }(z)}
+  
+⁠ is independent of the particular choice of path ⁠
+  
+    
+      
+        γ
+      
+    
+    {\displaystyle \gamma }
+  
+⁠, and thus ⁠
+  
+    
+      
+        F
+        (
+        z
+        )
+      
+    
+    {\displaystyle F(z)}
+  
+⁠ is a well-defined function on ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠ having ⁠
+  
+    
+      
+        
+          d
+        
+        F
+        =
+        f
+        
+        
+          d
+        
+        z
+      
+    
+    {\displaystyle \mathrm {d} F=f\,\mathrm {d} z}
+  
+⁠, or equivalently ⁠
+  
+    
+      
+        f
+        =
+        
+          d
+        
+        F
+        
+          /
+        
+        
+          d
+        
+        z
+      
+    
+    {\displaystyle f=\mathrm {d} F/\mathrm {d} z}
+  
+⁠.
+
+
+== Examples ==
+All polynomial functions in ⁠
+  
+    
+      
+        z
+      
+    
+    {\displaystyle z}
+  
+⁠  with complex coefficients are entire functions (holomorphic in the whole complex plane ⁠
+  
+    
+      
+        
+          C
+        
+      
+    
+    {\displaystyle \mathbb {C} }
+  
+⁠), and so are the exponential function ⁠
+  
+    
+      
+        exp
+        ⁡
+        z
+      
+    
+    {\displaystyle \exp z}
+  
+⁠ and the trigonometric functions ⁠
+  
+    
+      
+        cos
+        ⁡
+        
+          z
+        
+        =
+        
+          
+            
+              1
+              2
+            
+          
+        
+        
+          
+            (
+          
+        
+        exp
+        ⁡
+        (
+        +
+        i
+        z
+        )
+        +
+        exp
+        ⁡
+        (
+        −
+        i
+        z
+        )
+        
+          
+            )
+          
+        
+      
+    
+    {\displaystyle \cos {z}={\tfrac {1}{2}}{\bigl (}\exp(+iz)+\exp(-iz){\bigr )}}
+  
+⁠ and ⁠
+  
+    
+      
+        sin
+        ⁡
+        
+          z
+        
+        =
+        −
+        
+          
+            
+              1
+              2
+            
+          
+        
+        i
+        
+          
+            (
+          
+        
+        exp
+        ⁡
+        (
+        +
+        i
+        z
+        )
+        −
+        exp
+        ⁡
+        (
+        −
+        i
+        z
+        )
+        
+          
+            )
+          
+        
+      
+    
+    {\displaystyle \sin {z}=-{\tfrac {1}{2}}i{\bigl (}\exp(+iz)-\exp(-iz){\bigr )}}
+  
+⁠ (cf. Euler's formula). The principal branch of the complex logarithm function ⁠
+  
+    
+      
+        log
+        ⁡
+        z
+      
+    
+    {\displaystyle \log z}
+  
+⁠ is holomorphic on the domain ⁠
+  
+    
+      
+        
+          C
+        
+        ∖
+        {
+        z
+        ∈
+        
+          R
+        
+        :
+        z
+        ≤
+        0
+        }
+      
+    
+    {\displaystyle \mathbb {C} \smallsetminus \{z\in \mathbb {R} :z\leq 0\}}
+  
+⁠. The square root function can be defined as ⁠
+  
+    
+      
+        
+          
+            z
+          
+        
+        ≡
+        exp
+        ⁡
+        
+          
+            (
+          
+        
+        
+          
+            
+              1
+              2
+            
+          
+        
+        log
+        ⁡
+        z
+        
+          
+            )
+          
+        
+      
+    
+    {\displaystyle {\sqrt {z}}\equiv \exp {\bigl (}{\tfrac {1}{2}}\log z{\bigr )}}
+  
+⁠ and is therefore holomorphic wherever the logarithm ⁠
+  
+    
+      
+        log
+        ⁡
+        z
+      
+    
+    {\displaystyle \log z}
+  
+⁠ is. The reciprocal function ⁠
+  
+    
+      
+        
+          
+            
+              1
+              z
+            
+          
+        
+      
+    
+    {\displaystyle {\tfrac {1}{z}}}
+  
+⁠ is holomorphic on ⁠
+  
+    
+      
+        
+          C
+        
+        ∖
+        {
+        0
+        }
+      
+    
+    {\displaystyle \mathbb {C} \smallsetminus \{0\}}
+  
+⁠. (The reciprocal function, and any other rational function, is meromorphic on ⁠
+  
+    
+      
+        
+          C
+        
+      
+    
+    {\displaystyle \mathbb {C} }
+  
+⁠.)
+As a consequence of the Cauchy–Riemann equations, any real-valued holomorphic function must be constant. Therefore, the absolute value ⁠
+  
+    
+      
+        |
+        z
+        |
+      
+    
+    {\displaystyle \vert z\vert }
+  
+⁠, the argument ⁠
+  
+    
+      
+        arg
+        ⁡
+        z
+      
+    
+    {\displaystyle \arg z}
+  
+⁠, the real part ⁠
+  
+    
+      
+        Re
+        ⁡
+        (
+        z
+        )
+      
+    
+    {\displaystyle \operatorname {Re} (z)}
+  
+⁠ and the imaginary part ⁠
+  
+    
+      
+        Im
+        ⁡
+        (
+        z
+        )
+      
+    
+    {\displaystyle \operatorname {Im} (z)}
+  
+⁠ are not holomorphic. Another typical example of a continuous function which is not holomorphic is the complex conjugate ⁠
+  
+    
+      
+        
+          
+            
+              z
+              ¯
+            
+          
+        
+      
+    
+    {\displaystyle {\bar {z}}}
+  
+⁠. (The complex conjugate is antiholomorphic.)
+
+
+== Several variables ==
+The definition of a holomorphic function generalizes to several complex variables in a straightforward way. A function ⁠
+  
+    
+      
+        f
+        :
+        (
+        
+          z
+          
+            1
+          
+        
+        ,
+        
+          z
+          
+            2
+          
+        
+        ,
+        …
+        ,
+        
+          z
+          
+            n
+          
+        
+        )
+        ↦
+        f
+        (
+        
+          z
+          
+            1
+          
+        
+        ,
+        
+          z
+          
+            2
+          
+        
+        ,
+        …
+        ,
+        
+          z
+          
+            n
+          
+        
+        )
+      
+    
+    {\displaystyle f\colon (z_{1},z_{2},\ldots ,z_{n})\mapsto f(z_{1},z_{2},\ldots ,z_{n})}
+  
+⁠ in ⁠
+  
+    
+      
+        n
+      
+    
+    {\displaystyle n}
+  
+⁠ complex variables is analytic at a point ⁠
+  
+    
+      
+        p
+      
+    
+    {\displaystyle p}
+  
+⁠ if there exists a neighbourhood of ⁠
+  
+    
+      
+        p
+      
+    
+    {\displaystyle p}
+  
+⁠ in which ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is equal to a convergent power series in ⁠
+  
+    
+      
+        n
+      
+    
+    {\displaystyle n}
+  
+⁠ complex variables;
+the function ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is holomorphic in an open subset ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠ of ⁠
+  
+    
+      
+        
+          
+            C
+          
+          
+            n
+          
+        
+      
+    
+    {\displaystyle \mathbb {C} ^{n}}
+  
+⁠ if it is analytic at each point in ⁠
+  
+    
+      
+        U
+      
+    
+    {\displaystyle U}
+  
+⁠.  Osgood's lemma shows (using the multivariate Cauchy integral formula) that, for a continuous function ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠, this is equivalent to ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ being holomorphic in each variable separately (meaning that if any ⁠
+  
+    
+      
+        n
+        −
+        1
+      
+    
+    {\displaystyle n-1}
+  
+⁠ coordinates are fixed, then the restriction of ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is a holomorphic function of the remaining coordinate).  The much deeper Hartogs' theorem proves that the continuity assumption is unnecessary: ⁠
+  
+    
+      
+        f
+      
+    
+    {\displaystyle f}
+  
+⁠ is holomorphic if and only if it is holomorphic in each variable separately.
+More generally, a function of several complex variables that is square integrable over every compact subset of its domain is analytic if and only if it satisfies the Cauchy–Riemann equations in the sense of distributions.
+Functions of several complex variables are in some basic ways more complicated than functions of a single complex variable. For example, the region of convergence of a power series is not necessarily an open ball; these regions are logarithmically convex Reinhardt domains, the simplest example of which is a polydisk.  However, they also come with some fundamental restrictions. Unlike functions of a single complex variable, the possible domains on which there are holomorphic functions that cannot be extended to larger domains are highly limited. Such a set is called a domain of holomorphy.
+A complex differential ⁠
+  
+    
+      
+        (
+        p
+        ,
+        0
+        )
+      
+    
+    {\displaystyle (p,0)}
+  
+⁠-form ⁠
+  
+    
+      
+        α
+      
+    
+    {\displaystyle \alpha }
+  
+⁠ is holomorphic if and only if its antiholomorphic Dolbeault derivative is zero: ⁠
+  
+    
+      
+        
+          
+            
+              ∂
+              ¯
+            
+          
+        
+        α
+        =
+        0
+      
+    
+    {\displaystyle {\bar {\partial }}\alpha =0}
+  
+⁠.
+
+
+== Extension to functional analysis ==
+
+The concept of a holomorphic function can be extended to the infinite-dimensional spaces of functional analysis. For instance, the Fréchet or Gateaux derivative can be used to define a notion of a holomorphic function on a Banach space over the field of complex numbers.
+
+
+== See also ==
+
+
+== References ==
+
+
+== Further reading ==
+Blakey, Joseph (1958). University Mathematics (2nd ed.). London, UK: Blackie and Sons. OCLC 2370110.
+
+
+== External links ==
+"Analytic function", Encyclopedia of Mathematics, EMS Press, 2001 [1994]
